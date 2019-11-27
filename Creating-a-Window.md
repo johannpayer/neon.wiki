@@ -22,7 +22,6 @@ import java.awt.Graphics;
 import flamesdev.neon.critical.IGame;
 
 public class Game implements IGame {
-
 	@Override
 	public void render(Graphics graphics) {
 
