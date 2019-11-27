@@ -1,1 +1,2 @@
-Welcome to the neon wiki!
+![wiki](https://raw.githubusercontent.com/flamesdev/neon-docs/master/wiki.png)
+Welcome to the wiki!
