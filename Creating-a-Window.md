@@ -55,8 +55,6 @@ You can change them to your liking or read about them in the documentation liste
 We will pass a new instance of the "Game" class and the GameSettings to the _init_ method.\
 Our final Program class is now:
 ```java
-package flamesdev.neon.example;
-
 import flamesdev.neon.critical.GameSettings;
 import flamesdev.neon.critical.NeonEngine;
 
@@ -69,6 +67,6 @@ public class Program {
 Upon running your code, you should see a blank window appear.
 
 # Referenced Documentation
-[NeonEngine](https://flamesdev.github.io/neon-docs/flamesdev/neon/critical/NeonEngine.html)
-[IGame](https://flamesdev.github.io/neon-docs/flamesdev/neon/critical/IGame.html)
+[NeonEngine](https://flamesdev.github.io/neon-docs/flamesdev/neon/critical/NeonEngine.html)\
+[IGame](https://flamesdev.github.io/neon-docs/flamesdev/neon/critical/IGame.html)\
 [GameSettings](https://flamesdev.github.io/neon-docs/flamesdev/neon/critical/GameSettings.html)
