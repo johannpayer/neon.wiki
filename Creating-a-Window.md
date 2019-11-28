@@ -64,7 +64,7 @@ public class Program {
 }
 ```
 Upon running your code, you should see a blank window appear.\
-<img src="https://raw.githubusercontent.com/flamesdev/neon-docs/master/imgs/wiki1.PNG" width=60% >
+<img src="https://raw.githubusercontent.com/flamesdev/neon-docs/master/imgs/wiki-1.png" width=60% >
 
 # Referenced Documentation
 [NeonEngine](https://flamesdev.github.io/neon-docs/flamesdev/neon/critical/NeonEngine.html)\
