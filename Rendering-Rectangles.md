@@ -1,4 +1,4 @@
-# Disclaimer
+# Prerequisite
 Before beginning this tutorial, you must complete the **Creating a Window** tutorial.
 
 # Tutorial
