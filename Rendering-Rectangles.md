@@ -1,5 +1,5 @@
 # Note
-This tutorial was last confirmed to be valid for version [**Alpha 0.3.4**](https://github.com/flamesdev/neon/releases/tag/0.3.3a).\
+This tutorial was last confirmed to be valid for version [**Alpha 0.3.4**](https://github.com/flamesdev/neon/releases/tag/0.3.4a).\
 The code written for this tutorial may no longer be valid.
 
 # Prerequisite
