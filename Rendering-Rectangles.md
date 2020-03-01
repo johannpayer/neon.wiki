@@ -1,5 +1,9 @@
+# Note
+This tutorial was last confirmed to be valid for version [**Alpha 0.3.3**](https://github.com/flamesdev/neon/releases/tag/0.3.3a).\
+The code written for this tutorial may no longer be valid.
+
 # Prerequisite
-Before beginning this tutorial, you must complete the **Creating a Window** tutorial.
+Before beginning this tutorial, you must complete the [**Creating a Window**](https://github.com/flamesdev/neon/wiki/Creating-a-Window) tutorial.
 
 # Tutorial
 Let's begin. Navigate to your Game class and open it.\
@@ -11,7 +15,7 @@ The _render_ method in our class already provides us with a Graphics object, so 
 However, we still need to give the _drawRectangle_ method an instance of the Rectangle class.\
 To do this, we must use the Rectangle class's constructor. It requires the following parameters:
 ```java
-Hitbox hitbox,
+RectangularHitbox hitbox,
 Color color,
 boolean fill
 ```
@@ -27,11 +31,12 @@ Let's make it 40% of the screen width and height.\
 To achieve this, we will use 0.4 for the width and height parameters.\
 To make a rectangle with these settings, we must call its constructor with our desired parameters:
 ```java
-new Rectangle(new Hitbox(new Vector2D(0.5, 0.5), 0.4, 0.4), Color.blue, true)
+new Rectangle(new RectangularHitbox(new Vector2D(0.5, 0.5), 0.4, 0.4), Color.BLUE, true)
 ```
 Now, we have to call the _drawRectangle_ method in the RenderSystem class:
 ```java
-RenderSystem.drawRectangle(graphics, new Rectangle(new Hitbox(new Vector2D(0.5, 0.5), 0.4, 0.4), Color.blue, true));
+RenderSystem.drawRectangle(graphics, new Rectangle(new RectangularHitbox(new Vector2D(0.5, 0.5), 0.4, 0.4), Color.BLUE,
+    true));
 ```
 We must also import the RenderSystem class, so add the following code snippet to the start of your class file:
 ```java
