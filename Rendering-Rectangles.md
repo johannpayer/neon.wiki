@@ -44,6 +44,6 @@ We're all done! If you run your code, you should see a large blue rectangle in t
 <img src="https://raw.githubusercontent.com/flamesdev/neon-docs/master/imgs/wiki-2.png" width=60% >
 
 # Referenced Documentation
-[IGame](https://flamesdev.github.io/neon-docs/flamesdev/neon/critical/IGame.html)\
 [RenderSystem](https://flamesdev.github.io/neon-docs/flamesdev/neon/rendering/RenderSystem.html)\
-[Rectangle](https://flamesdev.github.io/neon-docs/flamesdev/neon/rendering/Rectangle.html)
+[Rectangle](https://flamesdev.github.io/neon-docs/flamesdev/neon/rendering/Rectangle.html)\
+[RectangularHitbox](https://flamesdev.github.io/neon-docs/flamesdev/neon/physics/RectangularHitbox.html)
