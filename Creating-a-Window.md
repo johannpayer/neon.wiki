@@ -32,7 +32,12 @@ public class Game implements IGame {
 
 	@Override
 	public void tick() {
-	
+
+	}
+
+	@Override
+	public void onExit() {
+
 	}
 }
 ```
