@@ -1,5 +1,5 @@
 # Note
-This tutorial was last confirmed to be valid for version [**Alpha 0.3.6**](https://github.com/flamesdev/neon/releases/tag/0.3.6a).
+This tutorial was last confirmed to be valid for version [**Alpha 0.1**](https://github.com/flamesdev/neon/releases/tag/v0.1-alpha).
 
 # Prerequisite
 Before beginning this tutorial, you must complete the [**Creating a Window**](https://github.com/flamesdev/neon/wiki/Creating-a-Window) tutorial.
@@ -43,7 +43,9 @@ import flamesdev.neon.rendering.RenderSystem;
 We're all done! If you run your code, you should see a large blue rectangle in the center of the screen.\
 <img src="https://raw.githubusercontent.com/flamesdev/neon-docs/master/imgs/wiki-2.png" width=60% >
 
-# Referenced Documentation
-[RenderSystem](https://flamesdev.github.io/neon-docs/flamesdev/neon/rendering/RenderSystem.html)\
+# Relevant Documentation
+[Hitbox](https://flamesdev.github.io/neon-docs/flamesdev/neon/physics/Hitbox.html)\
 [Rectangle](https://flamesdev.github.io/neon-docs/flamesdev/neon/rendering/Rectangle.html)\
-[RectangularHitbox](https://flamesdev.github.io/neon-docs/flamesdev/neon/physics/RectangularHitbox.html)
+[RectangularHitbox](https://flamesdev.github.io/neon-docs/flamesdev/neon/physics/RectangularHitbox.html)\
+[RenderSystem](https://flamesdev.github.io/neon-docs/flamesdev/neon/rendering/RenderSystem.html)\
+[Vector2D](https://flamesdev.github.io/neon-docs/flamesdev/neon/physics/Vector2D.html)
