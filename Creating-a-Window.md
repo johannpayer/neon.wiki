@@ -1,5 +1,5 @@
 # Note
-This tutorial was last confirmed to be valid for version [**Alpha 0.1**](https://github.com/flamesdev/neon/releases/tag/v0.1-alpha).
+This tutorial was last confirmed to be valid for version [**Alpha 0.2**](https://github.com/flamesdev/neon/releases/tag/v0.2-alpha).
 
 # Tutorial
 Welcome to the **Creating a Window** tutorial!\
