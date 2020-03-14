@@ -1,6 +1,3 @@
-# Note
-This tutorial was last confirmed to be valid for version [**Alpha 0.3**](https://github.com/flamesdev/neon/releases/tag/v0.3-alpha).
-
 # Tutorial
 Welcome to the **Creating a Window** tutorial!\
 First, create a new class. In this tutorial, we will be naming it "Program".\
