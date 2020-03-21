@@ -57,7 +57,7 @@ In this example, we will be using the following game settings:
 new GameSettings("Example Game", false, false, true, 1280, 720, 60, 2, true))
 ```
 You can change them to your liking or read about them in the documentation listed at the end of this tutorial.\
-We will pass a new instance of the "Game" class and the GameSettings to the _init_ method.\
+We will pass a new instance of the Game class and the GameSettings to the _init_ method.\
 Our final Program class is now:
 ```java
 import flamesdev.neon.critical.GameSettings;
