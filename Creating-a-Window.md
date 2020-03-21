@@ -11,7 +11,7 @@ public class Program {
 ```
 
 To begin using the Neon Library, you must call its main class and initialize it.\
-To do this call the static method _NeonEngine.init(IGame game, GameSettings settings)_.\
+To do this, call the static method _NeonEngine.init(IGame game, GameSettings settings)_.\
 This method requires two parameters: an instance of a class that implements the IGame interface and an instance of a GameSettings class.\
 So, we must create a new class. In this tutorial, we will be naming it "Game".\
 Now, make the class implement the IGame interface and add its respective methods, _tick_ and _render_.
