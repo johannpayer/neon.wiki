@@ -49,12 +49,14 @@ boolean maximize,
 int width,
 int height,
 double tickRate,
+double frameRate,
+boolean sleepThread,
 int buffers,
 boolean createWindow
 ```
 In this example, we will be using the following game settings:
 ```java
-new GameSettings("Example Game", false, false, true, 1280, 720, 60, 2, true))
+new GameSettings("Example Game", false, false, true, 1280, 720, 0, 60, true, 2, true))
 ```
 You can change them to your liking or read about them in the documentation listed at the end of this tutorial.\
 We will pass a new instance of the Game class and the GameSettings to the _init_ method.\
@@ -65,7 +67,7 @@ import flamesdev.neon.critical.NeonEngine;
 
 public class Program {
 	public static void main(String[] args) {
-		NeonEngine.init(new Game(), new GameSettings("Example Game", false, false, true, 1280, 720, 60, 2, true));
+		NeonEngine.init(new Game(), new GameSettings("Example Game", false, false, true, 1280, 720, 0, 60, true, 2, true));
 	}
 }
 ```
