@@ -16,7 +16,7 @@ Color color,
 boolean fill
 ```
 In this tutorial, we will be rendering a full blue rectangle in the center of the screen.\
-In this engine, screen positions range from zero to one.\
+In this game library, screen positions range from zero to one.\
 For example, the point at the bottom left corner of the screen is (0, 0) and the one at the top right is (1, 1).\
 So, to make a Vector2D object that represents a point at the center of the screen, we must do:
 ```java
