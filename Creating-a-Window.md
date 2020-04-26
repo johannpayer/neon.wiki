@@ -19,7 +19,7 @@ Your class should now look something like this:
 ```java
 import java.awt.Graphics;
 
-import flamesdev.neon.critical.IGame;
+import neon.critical.IGame;
 
 public class Game implements IGame {
 	@Override
@@ -62,8 +62,8 @@ You can change them to your liking or read about them in the documentation liste
 We will pass a new instance of the Game class and the GameSettings to the _init_ method.\
 Our final Program class is now:
 ```java
-import flamesdev.neon.critical.GameSettings;
-import flamesdev.neon.critical.NeonEngine;
+import neon.critical.GameSettings;
+import neon.critical.NeonEngine;
 
 public class Program {
 	public static void main(String[] args) {
