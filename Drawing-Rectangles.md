@@ -35,7 +35,7 @@ RenderSystem.drawRectangle(graphics, new Rectangle(new RectangularHitbox(new Vec
 ```
 We must also import the RenderSystem class, so add the following code snippet to the start of your class file:
 ```java
-import flamesdev.neon.rendering.RenderSystem;
+import neon.rendering.RenderSystem;
 ```
 We're all done! If you run your code, you should see a large blue rectangle in the center of the screen.\
 <img src="https://raw.githubusercontent.com/flamesdev/neon-docs/master/imgs/wiki-2.png" width=60% >
