@@ -33,7 +33,7 @@ Now, we have to call the _drawRectangle_ method in the RenderSystem class:
 ```java
 RenderSystem.drawRectangle(graphics, new Rectangle(new RectangularHitbox(new Vector2D(0.5, 0.5), 0.4, 0.4), Color.BLUE, true));
 ```
-We must also import the RenderSystem class, so add the following code snippet to the start of your class file:
+We must also import the RenderSystem class, so add the following code snippet to the beginning of your class file:
 ```java
 import neon.rendering.RenderSystem;
 ```
