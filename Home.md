@@ -1,2 +1,2 @@
-![wiki](https://raw.githubusercontent.com/flamesdev/neon-docs/master/imgs/wiki-banner.png)
-Welcome to the wiki!
+![banner](https://raw.githubusercontent.com/flamesdev/neon-docs/master/imgs/docs-banner.png)
+Welcome to the documentation!
