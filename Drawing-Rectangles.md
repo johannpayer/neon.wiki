@@ -38,7 +38,7 @@ We must also import the RenderSystem class, so add the following code snippet to
 import neon.rendering.RenderSystem;
 ```
 We're all done! If you run your code, you should see a large blue rectangle in the center of the screen.\
-<img src="https://raw.githubusercontent.com/flamesdev/neon-docs/master/imgs/wiki-2.png" width=60% >
+<img src="https://raw.githubusercontent.com/flamesdev/neon-docs/master/imgs/docs-2.png" width=60% >
 
 # Relevant Documentation
 [Hitbox](https://flamesdev.github.io/neon-docs/flamesdev/neon/physics/Hitbox.html)\
