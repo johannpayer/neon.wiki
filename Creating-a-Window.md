@@ -92,7 +92,7 @@ public class Game implements neon.critical.Game {
 }
 ```
 Upon running your code, you should see a blank window appear.\
-<img src="https://raw.githubusercontent.com/flamesdev/neon-docs/master/imgs/docs-1.png" width=60% >
+<img src="https://raw.githubusercontent.com/flamesdev/neon-docs/master/imgs/wiki-1.png" width=60% >
 
 # Relevant Documentation
 [GameSettings](https://flamesdev.github.io/neon-docs/neon/critical/GameSettings.html)\
