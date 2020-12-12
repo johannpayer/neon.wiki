@@ -1,3 +1,6 @@
+# Warning
+This tutorial was written for Alpha 0.16 of the Neon Game Library and is currently oudated.
+
 # Tutorial
 Welcome to the **Creating a Window** tutorial!\
 First, create a new class. In this tutorial, we will name it "Game".\
