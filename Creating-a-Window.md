@@ -1,5 +1,5 @@
 # Warning
-This tutorial was written for Alpha 0.16 of the Neon Game Library and is currently oudated.
+This tutorial was written for Alpha 0.15 of the Neon Game Library and is currently outdated.
 
 # Tutorial
 Welcome to the **Creating a Window** tutorial!\
